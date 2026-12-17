@@ -29,4 +29,5 @@ jobs:
       - uses: softprops/action-gh-release@v2
         with:
           files: ${{ matrix.asset }}
-          generate_release_notes: true
+          body_path: RELEASE_NOTES_v0.1.0.md
+          name: Dusk ${{ github.ref_name }}

@@ -1,6 +1,6 @@
 <div align="center">
 
-# Dusk
+<img src="docs/images/banner.png" alt="Dusk — la terminal que no cansa la vista" width="100%">
 
 **La terminal que no cansa la vista.**
 Un emulador de terminal escrito 100 % en Rust para Linux, Windows y macOS.
@@ -16,6 +16,27 @@ Un emulador de terminal escrito 100 % en Rust para Linux, Windows y macOS.
 </div>
 
 ---
+
+## Capturas
+
+<p align="center">
+  <img src="docs/images/term-claude-ash.png" alt="Dusk con la paleta Claude Ash y el prompt por defecto" width="100%"><br>
+  <sub><b>Claude Ash</b> (paleta por defecto): prompt de dos líneas con rama git, colores ANSI y bloques dibujados geométricamente.</sub>
+</p>
+
+<table>
+  <tr>
+    <td width="50%"><img src="docs/images/settings.png" alt="Panel de ajustes con las 9 paletas"><br><sub><b>Ajustes</b> (<code>Ctrl+,</code>): paletas, fuente, prompt, atajos.</sub></td>
+    <td width="50%"><img src="docs/images/palette.png" alt="Paleta de comandos"><br><sub><b>Paleta de comandos</b> (<code>Ctrl+Shift+P</code>) con búsqueda difusa.</sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="docs/images/shortcuts.png" alt="Chuleta de atajos F1"><br><sub><b>Chuleta de atajos</b> (<code>F1</code>) con tus valores actuales.</sub></td>
+    <td width="50%"><img src="docs/images/term-parchment.png" alt="Paleta clara Parchment"><br><sub>Paleta clara <b>Parchment</b>: el prompt se recolorea con el tema.</sub></td>
+  </tr>
+  <tr>
+    <td colspan="2"><img src="docs/images/term-operator.png" alt="Paleta Operator" width="100%"><br><sub><b>Operator</b>: verde sobrio pensado para pentesting.</sub></td>
+  </tr>
+</table>
 
 ## Índice
 
