@@ -1,0 +1,517 @@
+{
+ "themes": [
+  {
+   "name": "Claude Ash",
+   "light": false,
+   "bg": "#252422",
+   "surface": "#2e2c29",
+   "fg": "#e9e5dc",
+   "cursor": "#d97757",
+   "selection": "#4a3f38",
+   "accent": "#d97757",
+   "accent2": "#a99bd3",
+   "ansi": [
+    "#3a3733",
+    "#d9716b",
+    "#8fb573",
+    "#d4b062",
+    "#7ba3d4",
+    "#b48ac7",
+    "#6bb5b0",
+    "#cfc9bd",
+    "#7d776c",
+    "#e88f88",
+    "#a8cc8c",
+    "#e3c682",
+    "#97b9e3",
+    "#c8a3d8",
+    "#88cbc6",
+    "#f3efe6"
+   ]
+  },
+  {
+   "name": "Dusk",
+   "light": false,
+   "bg": "#1e1c28",
+   "surface": "#272536",
+   "fg": "#dedbea",
+   "cursor": "#e0a066",
+   "selection": "#3f3a63",
+   "accent": "#9684d6",
+   "accent2": "#d9965f",
+   "ansi": [
+    "#34314a",
+    "#d9716b",
+    "#8fb573",
+    "#d4b062",
+    "#7ba3d4",
+    "#b48ac7",
+    "#6bb5b0",
+    "#cdc9de",
+    "#7a7596",
+    "#e88f88",
+    "#a8cc8c",
+    "#e3c682",
+    "#97b9e3",
+    "#c8a3d8",
+    "#88cbc6",
+    "#f1effa"
+   ]
+  },
+  {
+   "name": "Graphite",
+   "light": false,
+   "bg": "#1f2125",
+   "surface": "#282b30",
+   "fg": "#d9dce1",
+   "cursor": "#7eb0e0",
+   "selection": "#384454",
+   "accent": "#6ea4d8",
+   "accent2": "#d4a05a",
+   "ansi": [
+    "#34383f",
+    "#d9716b",
+    "#8fb573",
+    "#d4b062",
+    "#7ba3d4",
+    "#b48ac7",
+    "#6bb5b0",
+    "#c9cdd4",
+    "#7b828d",
+    "#e88f88",
+    "#a8cc8c",
+    "#e3c682",
+    "#97b9e3",
+    "#c8a3d8",
+    "#88cbc6",
+    "#f2f4f7"
+   ]
+  },
+  {
+   "name": "Obsidian",
+   "light": false,
+   "bg": "#111214",
+   "surface": "#1a1b1e",
+   "fg": "#d0d3d8",
+   "cursor": "#e08a5b",
+   "selection": "#33353c",
+   "accent": "#e08a5b",
+   "accent2": "#7f93c9",
+   "ansi": [
+    "#2a2c31",
+    "#d9716b",
+    "#8fb573",
+    "#d4b062",
+    "#7ba3d4",
+    "#b48ac7",
+    "#6bb5b0",
+    "#c4c7cd",
+    "#73777f",
+    "#e88f88",
+    "#a8cc8c",
+    "#e3c682",
+    "#97b9e3",
+    "#c8a3d8",
+    "#88cbc6",
+    "#eef0f3"
+   ]
+  },
+  {
+   "name": "Arctic",
+   "light": false,
+   "bg": "#242933",
+   "surface": "#2c3240",
+   "fg": "#d6dce8",
+   "cursor": "#8fbcd4",
+   "selection": "#3b4659",
+   "accent": "#86b4d0",
+   "accent2": "#d49670",
+   "ansi": [
+    "#3a4252",
+    "#d9716b",
+    "#8fb573",
+    "#d4b062",
+    "#7ba3d4",
+    "#b48ac7",
+    "#6bb5b0",
+    "#cdd3df",
+    "#7a8499",
+    "#e88f88",
+    "#a8cc8c",
+    "#e3c682",
+    "#97b9e3",
+    "#c8a3d8",
+    "#88cbc6",
+    "#eff2f7"
+   ]
+  },
+  {
+   "name": "Operator",
+   "light": false,
+   "bg": "#0f1512",
+   "surface": "#161e1a",
+   "fg": "#c8d6cc",
+   "cursor": "#6fc79a",
+   "selection": "#24392f",
+   "accent": "#5fb98a",
+   "accent2": "#d2a24c",
+   "ansi": [
+    "#25322b",
+    "#d9716b",
+    "#7fc28a",
+    "#d4b062",
+    "#7ba3d4",
+    "#b48ac7",
+    "#5fb8ac",
+    "#c0cfc5",
+    "#6d8074",
+    "#e88f88",
+    "#9bd6a4",
+    "#e3c682",
+    "#97b9e3",
+    "#c8a3d8",
+    "#88cbc6",
+    "#eaf3ec"
+   ]
+  },
+  {
+   "name": "Rosewood",
+   "light": false,
+   "bg": "#221d20",
+   "surface": "#2b2428",
+   "fg": "#e6dde0",
+   "cursor": "#d4808f",
+   "selection": "#47323a",
+   "accent": "#c9788a",
+   "accent2": "#c9a66b",
+   "ansi": [
+    "#382f34",
+    "#d9716b",
+    "#8fb573",
+    "#d4b062",
+    "#7ba3d4",
+    "#b48ac7",
+    "#6bb5b0",
+    "#d4c9cd",
+    "#82727a",
+    "#e88f88",
+    "#a8cc8c",
+    "#e3c682",
+    "#97b9e3",
+    "#c8a3d8",
+    "#88cbc6",
+    "#f6eff1"
+   ]
+  },
+  {
+   "name": "Parchment",
+   "light": true,
+   "bg": "#f5f1e8",
+   "surface": "#ebe6da",
+   "fg": "#34302a",
+   "cursor": "#c4592f",
+   "selection": "#dfd3bd",
+   "accent": "#c4592f",
+   "accent2": "#6c60b0",
+   "ansi": [
+    "#34302a",
+    "#b3433d",
+    "#4a7d2f",
+    "#8a6014",
+    "#2f64a8",
+    "#8344a0",
+    "#1d7673",
+    "#b8b0a0",
+    "#7a7262",
+    "#c4524b",
+    "#5a8f3c",
+    "#9c7020",
+    "#3f74b8",
+    "#9455b2",
+    "#2a8886",
+    "#fffdf8"
+   ]
+  },
+  {
+   "name": "Porcelain",
+   "light": true,
+   "bg": "#f6f7f9",
+   "surface": "#e9ecf1",
+   "fg": "#2a2f38",
+   "cursor": "#2f6fb5",
+   "selection": "#cfd9ea",
+   "accent": "#2f6fb5",
+   "accent2": "#b8651f",
+   "ansi": [
+    "#2a2f38",
+    "#b3433d",
+    "#4a7d2f",
+    "#8a6014",
+    "#2f64a8",
+    "#8344a0",
+    "#1d7673",
+    "#b4bbc7",
+    "#707889",
+    "#c4524b",
+    "#5a8f3c",
+    "#9c7020",
+    "#3f74b8",
+    "#9455b2",
+    "#2a8886",
+    "#ffffff"
+   ]
+  }
+ ],
+ "presets": [
+  {
+   "name": "Dusk",
+   "template": "{dim}╭─{reset}{?root}{err}{/}{?!root}{accent}{/}{bold}{user}{reset}{dim}@{reset}{text}{host}{reset} {accent2}{cwd}{reset}{?git} {dim}en{reset} {ok}{git}{reset}{/}{?status} {err}✘ {status}{reset}{/}{nl}{dim}╰─{reset}{?root}{err}{/}{?!root}{accent}{/}{symbol}{reset} "
+  },
+  {
+   "name": "Minimal",
+   "template": "{accent}{cwd_base}{reset}{?git} {dim}{git}{reset}{/}{?status} {err}{status}{reset}{/} {dim}{symbol}{reset} "
+  },
+  {
+   "name": "Clásico",
+   "template": "{?root}{err}{/}{?!root}{ok}{/}{bold}{user}@{host}{reset}:{info}{bold}{cwd}{reset}{symbol} "
+  },
+  {
+   "name": "Operador",
+   "template": "{dim}┌──({reset}{?root}{err}{/}{?!root}{accent}{/}{bold}{user}@{host}{reset}{dim}){reset}{?vpn}{dim}-[{reset}{warn}{vpn}{reset}{dim}]{reset}{/}{dim}-[{reset}{text}{cwd}{reset}{dim}]{reset}{?status}{dim}-[{reset}{err}{status}{reset}{dim}]{reset}{/}{nl}{dim}└─{reset}{?root}{err}{/}{?!root}{accent}{/}{symbol}{reset} "
+  },
+  {
+   "name": "Redes",
+   "template": "{accent}{host}{reset} {dim}│{reset} {text}{ip}{reset}{?vpn} {dim}»{reset} {warn}{vpn}{reset}{/} {dim}│{reset} {accent2}{cwd}{reset}{nl}{dim}{time}{reset} {?root}{err}{/}{?!root}{accent}{/}{symbol}{reset} "
+  },
+  {
+   "name": "Desarrollo",
+   "template": "{dim}{time}{reset} {accent}{cwd_base}{reset}{?git} {dim}({reset}{ok}{git}{reset}{dim}){reset}{/}{?status} {err}[{status}]{reset}{/} {accent2}{symbol}{reset} "
+  }
+ ],
+ "actions": [
+  {
+   "id": "new_tab",
+   "label": "Nueva pestaña",
+   "group": "Pestañas"
+  },
+  {
+   "id": "close_tab",
+   "label": "Cerrar pestaña",
+   "group": "Pestañas"
+  },
+  {
+   "id": "next_tab",
+   "label": "Pestaña siguiente",
+   "group": "Pestañas"
+  },
+  {
+   "id": "prev_tab",
+   "label": "Pestaña anterior",
+   "group": "Pestañas"
+  },
+  {
+   "id": "goto_tab_1",
+   "label": "Ir a la pestaña 1",
+   "group": "Pestañas"
+  },
+  {
+   "id": "goto_tab_2",
+   "label": "Ir a la pestaña 2",
+   "group": "Pestañas"
+  },
+  {
+   "id": "goto_tab_3",
+   "label": "Ir a la pestaña 3",
+   "group": "Pestañas"
+  },
+  {
+   "id": "goto_tab_4",
+   "label": "Ir a la pestaña 4",
+   "group": "Pestañas"
+  },
+  {
+   "id": "goto_tab_5",
+   "label": "Ir a la pestaña 5",
+   "group": "Pestañas"
+  },
+  {
+   "id": "goto_tab_6",
+   "label": "Ir a la pestaña 6",
+   "group": "Pestañas"
+  },
+  {
+   "id": "goto_tab_7",
+   "label": "Ir a la pestaña 7",
+   "group": "Pestañas"
+  },
+  {
+   "id": "goto_tab_8",
+   "label": "Ir a la pestaña 8",
+   "group": "Pestañas"
+  },
+  {
+   "id": "goto_tab_9",
+   "label": "Ir a la pestaña 9",
+   "group": "Pestañas"
+  },
+  {
+   "id": "copy",
+   "label": "Copiar selección",
+   "group": "Edición"
+  },
+  {
+   "id": "paste",
+   "label": "Pegar",
+   "group": "Edición"
+  },
+  {
+   "id": "search",
+   "label": "Buscar en el historial",
+   "group": "Edición"
+  },
+  {
+   "id": "clear_history",
+   "label": "Borrar historial",
+   "group": "Edición"
+  },
+  {
+   "id": "scroll_page_up",
+   "label": "Historial: página arriba",
+   "group": "Historial"
+  },
+  {
+   "id": "scroll_page_down",
+   "label": "Historial: página abajo",
+   "group": "Historial"
+  },
+  {
+   "id": "scroll_top",
+   "label": "Historial: ir al principio",
+   "group": "Historial"
+  },
+  {
+   "id": "scroll_bottom",
+   "label": "Historial: ir al final",
+   "group": "Historial"
+  },
+  {
+   "id": "zoom_in",
+   "label": "Aumentar fuente",
+   "group": "Vista"
+  },
+  {
+   "id": "zoom_out",
+   "label": "Reducir fuente",
+   "group": "Vista"
+  },
+  {
+   "id": "zoom_reset",
+   "label": "Restablecer fuente",
+   "group": "Vista"
+  },
+  {
+   "id": "fullscreen",
+   "label": "Pantalla completa",
+   "group": "Vista"
+  },
+  {
+   "id": "next_theme",
+   "label": "Siguiente paleta",
+   "group": "Vista"
+  },
+  {
+   "id": "prev_theme",
+   "label": "Paleta anterior",
+   "group": "Vista"
+  },
+  {
+   "id": "palette",
+   "label": "Paleta de comandos",
+   "group": "Aplicación"
+  },
+  {
+   "id": "settings",
+   "label": "Abrir ajustes",
+   "group": "Aplicación"
+  },
+  {
+   "id": "shortcuts_help",
+   "label": "Mostrar chuleta de atajos",
+   "group": "Aplicación"
+  }
+ ],
+ "tokens": [
+  [
+   "{user}",
+   "Usuario"
+  ],
+  [
+   "{host}",
+   "Nombre del equipo"
+  ],
+  [
+   "{cwd}",
+   "Carpeta actual (~ para la personal)"
+  ],
+  [
+   "{cwd_base}",
+   "Solo el nombre de la carpeta"
+  ],
+  [
+   "{git}",
+   "Rama de git (vacío fuera de un repo)"
+  ],
+  [
+   "{status}",
+   "Código de salida si el último comando falló"
+  ],
+  [
+   "{time}",
+   "Hora HH:MM"
+  ],
+  [
+   "{time_s}",
+   "Hora HH:MM:SS"
+  ],
+  [
+   "{date}",
+   "Fecha AAAA-MM-DD"
+  ],
+  [
+   "{symbol}",
+   "$ (o # si eres root; > en Windows)"
+  ],
+  [
+   "{ip}",
+   "IP local principal"
+  ],
+  [
+   "{vpn}",
+   "IP de la VPN (tun0/tap0/wg0/tailscale)"
+  ],
+  [
+   "{nl}",
+   "Salto de línea"
+  ],
+  [
+   "{?git}…{/}",
+   "Bloque solo si hay valor (git, status, ip, vpn, root)"
+  ],
+  [
+   "{?!vpn}…{/}",
+   "Bloque solo si NO hay valor"
+  ],
+  [
+   "{accent} {ok} {err}…",
+   "Colores de la paleta (accent, accent2, text, dim, ok, err, warn, info, magenta, cyan)"
+  ],
+  [
+   "{#ff8800}",
+   "Color RGB exacto"
+  ],
+  [
+   "{bold} {italic} {reset}",
+   "Estilos y restablecer"
+  ]
+ ]
+}
